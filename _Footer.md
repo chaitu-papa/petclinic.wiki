@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/amitvashist7/kubernetes-project/master/setup/Vagrantfile
